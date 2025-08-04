@@ -1,16 +1,31 @@
-## Hi there 👋
+## 👋 Hi, I'm Abhishek Kumar Gupta
 
-<!--
-**Abhishekkumar-gupta/Abhishekkumar-gupta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring DevOps Engineer | Backend Developer  
+🚀 Just completed my first CI/CD project: **GitHub Actions → Azure DevOps Pipelines**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **CI/CD:** GitHub Actions, Azure DevOps Pipelines  
+- **Containers:** Docker  
+- **Cloud:** Azure  
+- **Languages:** C#, JavaScript  
+- **Tools:** Visual Studio, GitHub, Azure CLI
+
+---
+
+### 📌 Featured Project: Voting App CI/CD Migration
+
+I migrated a microservices-based voting app from GitHub Actions to Azure DevOps using self-hosted agents, pipelines, and Docker!
+
+✅ Services:
+- 🗳️ `vote-service`
+- 📊 `result-service`
+- ⚙️ `worker-service`
+
+🔗 [Check out the repo(s)](https://github.com/Abhishekkumar-gupta?tab=repositories)
+
+---
+
+📫 Reach out to me on [LinkedIn](https://linkedin.com/in/your-link)  
